@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+openpyxl
+statsmodels
+xgboost
+scikit-learn
